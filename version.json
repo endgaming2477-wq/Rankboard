@@ -1,7 +1,7 @@
 {
-  "version": "3.1",
-  "code": 5,
-  "apk": "Rankboard-3.1.apk",
-  "sha256": "fecfc30a5a9add9aeabc5b2cd000c283e4ff6a534de0d63f040d13e408f37442",
-  "notes": "- The app can now update itself\n- See what is new before you update"
+  "version": "3.2",
+  "code": 6,
+  "apk": "Rankboard-3.2.apk",
+  "sha256": "a2369c518284452062aa68b675866eab2d90e60d8b2f4b2e6511dba5a5d200b3",
+  "notes": "- Reveal video: turn your ranking into a video for Reels and Shorts\n- Taste card: a shareable verdict on your choices\n- Blind ranking: one item at a time, no take-backs\n- Wheel: let fate pick an item and its tier\n- Then vs now: see how your ranking changes over time\n- Paste a whole list at once\n- Select and move several items together\n- Crop and zoom pictures\n- Folders and search for projects\n- Back up and restore your lists\n- Recently deleted projects stay for 30 days\n- Faster big lists and crash recovery"
 }
