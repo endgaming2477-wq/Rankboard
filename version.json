@@ -1,7 +1,7 @@
 {
-  "version": "3.2",
-  "code": 6,
-  "apk": "Rankboard-3.2.apk",
-  "sha256": "a2369c518284452062aa68b675866eab2d90e60d8b2f4b2e6511dba5a5d200b3",
-  "notes": "- Reveal video: turn your ranking into a video for Reels and Shorts\n- Taste card: a shareable verdict on your choices\n- Blind ranking: one item at a time, no take-backs\n- Wheel: let fate pick an item and its tier\n- Then vs now: see how your ranking changes over time\n- Paste a whole list at once\n- Select and move several items together\n- Crop and zoom pictures\n- Folders and search for projects\n- Back up and restore your lists\n- Recently deleted projects stay for 30 days\n- Faster big lists and crash recovery"
+  "version": "3.3",
+  "code": 7,
+  "apk": "Rankboard-3.3.apk",
+  "sha256": "59ae2baf6b9ce1f2994ecb8e0461d64ac441a5c21d728ad82a901ec2268c9eac",
+  "notes": "- A cleaner, simpler look everywhere\n- Bracket: a knockout tournament with a champion\n- Friend match, Guess mine and Speed round\n- Board themes: Neon, Comic, Chalk and Arcade\n- Videos: speed, order, countdown, your own voiceover and music\n- Image sizes: Square, Story and Wide, with your channel name\n- Notes on items\n- Badges, daily streak and your stats\n- Share photos or text straight into a list\n- Home screen widget with today's challenge\n- Get a notification when an update is ready"
 }
