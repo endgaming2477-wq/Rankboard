@@ -1,0 +1,7 @@
+{
+  "version": "3.1",
+  "code": 5,
+  "apk": "Rankboard-3.1.apk",
+  "sha256": "fecfc30a5a9add9aeabc5b2cd000c283e4ff6a534de0d63f040d13e408f37442",
+  "notes": "- The app can now update itself\n- See what is new before you update"
+}
