@@ -1,7 +1,7 @@
 {
-  "version": "3.3",
-  "code": 7,
-  "apk": "Rankboard-3.3.apk",
-  "sha256": "59ae2baf6b9ce1f2994ecb8e0461d64ac441a5c21d728ad82a901ec2268c9eac",
-  "notes": "- A cleaner, simpler look everywhere\n- Bracket: a knockout tournament with a champion\n- Friend match, Guess mine and Speed round\n- Board themes: Neon, Comic, Chalk and Arcade\n- Videos: speed, order, countdown, your own voiceover and music\n- Image sizes: Square, Story and Wide, with your channel name\n- Notes on items\n- Badges, daily streak and your stats\n- Share photos or text straight into a list\n- Home screen widget with today's challenge\n- Get a notification when an update is ready"
+  "version": "3.4",
+  "code": 8,
+  "apk": "Rankboard-3.4.apk",
+  "sha256": "4fd18a8753e39f65f609b0a54e4d101eb969cfe88cbefb730e609bc87be7bf6a",
+  "notes": "- 109 new templates, 142 in total, across 21 subjects\n- Real photos and clean 3D cards instead of basic emoji, in every template and daily challenge\n- Picture covers on the Templates page\n- Search templates by name or by any item inside them\n- Picture credits in Settings"
 }
